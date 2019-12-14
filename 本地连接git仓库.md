@@ -23,4 +23,6 @@
 第八步:：选择要连接的仓库；命令如下：
  git remote add origin git@github.com:用户名/仓库名.git  
                          
-上面已经大功告成；
+上面已经大功告成。
+
+from: https://blog.csdn.net/ningyanggege/article/details/86155479
