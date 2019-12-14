@@ -8,7 +8,7 @@
  ssh-keygen -t rsa -C "*****@**.com“
 
 第五：找到生成的ssh文件；（默认C:\Users\Administrator\.ssh\id_rsa.pub)，然后复制文本内容，
-
+![](https://img-blog.csdnimg.cn/20190109153323737.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L25pbmd5YW5nZ2VnZQ==,size_16,color_FFFFFF,t_70)
 然后进入git个人中心，点击Settings-SSH and GPG keys，再点击新建ssh,粘贴过去就完事了；
 
 第六步：测试是否连接上；命令如下：
